@@ -1,4 +1,4 @@
-# Real-Time Explainable Fraud Risk Scoring System
+#  Explainable Fraud Risk Scoring System
 
 An end-to-end, production-style fraud detection pipeline built on the **IEEE-CIS Fraud Detection** dataset. The notebook engineers behavioral features, trains and tunes an **XGBoost** classifier, explains every prediction with **SHAP**, and converts raw scores into analyst-ready risk tiers and notes.
 
